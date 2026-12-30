@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodJet - Register</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #080808;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+    }
+
+    .register-container {
+      width: 100%;
+      max-width: 440px;
+      background: #500f20;
+      padding: 40px 35px;
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(120, 0, 35, 0.25);
+    }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 30px;
+      color: white;
+    }
+
+    .heading h1 {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .heading p {
+      color: #e2c5cd;
+      font-size: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 19px;
+    }
+
+    label {
+      display: block;
+      color: white;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #874354;
+      border-radius: 7px;
+      background: #290711;
+      color: white;
+      outline: none;
+      font-size: 14px;
+    }
+
+    input:focus {
+      border-color: #ff9caf;
+    }
+
+    input::placeholder {
+      color: #b99ba3;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #e5a0af;
+      color: #290711;
+      border: none;
+      border-radius: 7px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    button:hover {
+      background: #f3bdc9;
+    }
+
+    .login-text {
+      color: #e2c5cd;
+      text-align: center;
+      margin-top: 22px;
+      font-size: 14px;
+    }
+
+    .login-text a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="register-container">
+
+    <div class="heading">
+      <h1>FoodJet</h1>
+      <p>Create your account and start ordering!</p>
+    </div>
+
+    <form id="form">
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input
+          type="number"
+          id="age"
+          name="age"
+          placeholder="Enter your age"
+          min="1"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Create a password"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input
+          type="password"
+          id="confirmPassword"
+          name="confirmPassword"
+          placeholder="Confirm your password"
+          required
+        >
+      </div>
+
+      <button type="submit">Create Account</button>
+
+    </form>
+
+    <p class="login-text">
+      Already have an account? <a href="#">Login</a>
+    </p>
+
+  </div>
+
+</body>
+<script src="./index.js"></script>
+</html>
