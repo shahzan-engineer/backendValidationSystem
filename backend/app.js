@@ -1,27 +1,31 @@
 import express from "express";
 import cors from "cors"
-
+import { validateRegister } from "./src/middlewares/user.middlwwares.js"
 const app = express()
+
+app.use(express.json())
 
 app.use(cors())
 
+app.use(validateRegister)
 
+app.post("/api/user/register", (req, res) => {
 
-app.post("/api/user", (req, res) => {
+    const { name, email, age, password, confirmPassword } = req.body
 
-
-    // const { name, mail, age, password, confirmPassword } = req.body
 
 
     console.log(req.body)
-   
-   
-    // res.send("Sb ready hai server aur db connected hai aur ready hai ik number ab kal frontend se data lena hai check krna hai ki data a rha hai ki nhi ")
+    
 
 
-    // jb mai postman se data bhejra hu to undefined a raha hai 
+
+
 
 
 })
+
+
+
 
 export { app }
