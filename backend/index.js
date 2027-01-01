@@ -10,17 +10,13 @@ const PORT = process.env.PORT || 2000
 connectToDatabase()
 
 
-    .then(app.listen(PORT, () => {
-
-        console.log(`Server is running on port ${PORT}`)
-
-    }))
-
-    .catch((error) => {
-
-        console.log("Facing error while starting the server")
+connectToDatabase()
+    .then(() => {
+        app.listen(PORT, () => {
+            console.log(`Server is running on port ${PORT}`);
+        });
     })
-
-
-
+    .catch((error) => {
+        console.log("Facing error while starting the server", error.message);
+    });
  

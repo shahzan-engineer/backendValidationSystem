@@ -1,7 +1,4 @@
 import mongoose from "mongoose"
-import express from "express"
-
-const PORT = process.env.PORT || 2000
 
 const connectToDatabase = async () => {
 

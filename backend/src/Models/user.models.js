@@ -3,7 +3,7 @@ import mongoose from "mongoose"
 
 const userRegister = new mongoose.Schema({
 
-    fullname: {
+    name: {
         type: String,
         trim: true,
         required: [true, "fullname is required "],
